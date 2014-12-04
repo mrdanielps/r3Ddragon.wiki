@@ -12,5 +12,3 @@ If you want to try it out, you might want to change some configuration options i
 * Changing DSPMODE to DM_3D enables 3D (but runs slower).
 * Changing FRMSKIP enables frameskip.
 * Setting PALMODE to PAL_RED enables the red palette (for those who like to [play golf in red fields](http://youtu.be/OyVAp0tOk5A?t=10m46s). Just like in real life, right?)
-
-Rom loading from the SD card is still being worked on (it's almost there), so if you want to be able to use this you might need to define NOFS so that the rom placed on data/vbrom.bin gets compiled into the executable.
