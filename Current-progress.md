@@ -7,8 +7,7 @@ Commercial roms [seem](img/screenshot3.png) to [work](img/screenshot4.png). [Tel
 
 The framerate is too low to be playable and it still needs to be optimized a lot.
 
-At the moment it only runs when compiled as a .CIA.
-Loading it as a .3dsx crashes after a few frames, when it tries to display graphics. From my testing, it seems to be triggered when reading from p_rgbPalette in the function vRenderCharacter (which is in vb_dsp.c).
+Now works when compiled as .3dsx.
 
 If you want to try it out, you might want to change some configuration options in [vb_set.c](https://github.com/mrdanielps/r3Ddragon/blob/master/source/vb_set.c):
 * Changing DSPMODE to DM_3D (or adjusting the slider in the menu) enables 3D (but runs slower).
