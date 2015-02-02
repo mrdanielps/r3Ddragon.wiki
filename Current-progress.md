@@ -20,3 +20,5 @@ If you want to try it out, you might want to change some configuration options i
 
 **Update 29/1/2015:** I've been working on the dynamic recompiler and after a lot of painful debugging it managed to run a homebrew demo. Nothing else works, mainly because almost half of the instructions aren't implemented. It only works on 3dmoo at the moment and it might need some changes before it runs on a real 3DS, but it's a good start.
 With CPU emulation not being that big of a bottleneck, the next step would be to rewrite the display functions to use hardware rendering, but that probably won't be happening until the dynarec works well enough.
+
+**Update 1/2/2015:** I've pushed my changes to the [dynarec branch](https://github.com/mrdanielps/r3Ddragon/tree/dynarec). Don't expect anything too efficient for now, but it seems about twice as fast as the interpreter in the Reality Boy Demo (which is the only working ROM at the moment).
