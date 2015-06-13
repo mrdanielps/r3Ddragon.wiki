@@ -1,6 +1,6 @@
 Thanks to some awesome people at GBAtemp, r3Ddragon has been tested on real 3DSs and it managed to run some homebrew, although there are some issues that need to be fixed.
 
-You can see some videos of it working [here](http://youtu.be/jN3VVh6dNQA) and [here](http://youtu.be/TmHfSS32roY).
+You can see a video of it working [here](https://youtu.be/6F6yOVeHD2k).
 Screenshots can be found [here](http://github.com/mrdanielps/r3Ddragon/wiki/Screenshots)
 
 Commercial roms [seem](img/screenshot3.png) to [work](img/screenshot4.png). [Teleroboxer](img/screenshot5.png) loads the menu but crashes when [starting a game](img/screenshot6.png) (there's a memory read/write error that shouldn't be too hard to debug once I actually get some free time...)
