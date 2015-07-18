@@ -24,3 +24,7 @@ With CPU emulation not being that big of a bottleneck, the next step would be to
 **Update 1/2/2015:** I've pushed my changes to the [dynarec branch](https://github.com/mrdanielps/r3Ddragon/tree/dynarec). Don't expect anything too efficient for now, but it seems about twice as fast as the interpreter in the Reality Boy Demo (which is the only working ROM at the moment).
 
 **Update 25/3/2015:** I decided to look at [how](http://pandorawiki.org/Mupen64plus_dynamic_recompiler) other emulators implemented their recompilers and got some ideas on what I should do next. I've been experimenting with some of the stuff and I feel like I'm going to have to make some big changes to the dynarec before anything else. The thing is, that will break everything and bring new issues that will have to be fixed, and that sounds boring. Like, super boring. I was going to be busy for the next few weeks anyway with exams and a project, so I guess I'll be more motivated when I come back.
+
+**Update 18/7/2015:** Since the last update I optimized it a bunch and now it runs at 25-50 fps, depending on the complexity. I also got Mario's Tennis booting up, but not showing any graphics in-game.
+
+On another note, I was looking forward to Ninjhax 2.0 to make it playable on N3DS, but HB_ReprotectMemory isn't available. It's a bummer because Mednafen VB got a 3X improvement.
