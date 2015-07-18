@@ -1,6 +1,6 @@
-**Update 18/7/2015:** Since the last update I optimized it a bunch and now it runs at 25-50 fps, depending on the complexity of the ROM. I also got Mario's Tennis booting up, but it's not showing any graphics in-game.
+**Update 18/7/2015:** Since the last update I optimized it a bunch and now it runs at 25-50 fps, depending on the complexity of the ROM and the amount of frameskip. I also got Mario's Tennis booting up, but it's not showing any graphics in-game.
 
-On another note, I was looking forward to Ninjhax 2.0 to make it playable on N3DS, but HB_ReprotectMemory isn't available. It's a bummer because Mednafen VB got a 3X speed boost and the dynarec could benefit a lot from it.
+On another note, I was looking forward to Ninjhax 2.0 to make it playable on N3DS, but HB_ReprotectMemory isn't available. It's a bummer because Mednafen VB got a 3X speed boost (from 8 to 25 fps) and the dynarec could benefit a lot from it.
 
 **Update 25/3/2015:** I decided to look at [how](http://pandorawiki.org/Mupen64plus_dynamic_recompiler) other emulators implemented their recompilers and got some ideas on what I should do next. I've been experimenting with some of the stuff and I feel like I'm going to have to make some big changes to the dynarec before anything else. The thing is, that will break everything and bring new issues that will have to be fixed, and that sounds boring. Like, super boring. I was going to be busy for the next few weeks anyway with exams and a project, so I guess I'll be more motivated when I come back.
 
