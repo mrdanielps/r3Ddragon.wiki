@@ -1,6 +1,13 @@
-**NOTE: At the moment the emulation is very slow (about 5-6 fps) but most homebrews and some retail ROMs work perfectly.**
+**NOTE: This is very outdated**
 
 ***
+Dynarec
+-------
+
+_TODO_
+
+Interpreter
+-----------
 
 **Flappy cheep-cheep** (Homebrew) : works fine 
 
