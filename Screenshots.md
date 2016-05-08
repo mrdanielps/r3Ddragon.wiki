@@ -1,4 +1,28 @@
-Here's some homebrew running on r3Ddragon under [Citra](https://github.com/citra-emu/citra)
+##### Recent screenshots (dynarec):
+
+Wario Land
+
+![](img/screenshot7.png)
+
+![](img/screenshot8.png)
+
+Insmouse
+
+![](img/screenshot11.png)
+
+![](img/screenshot12.png)
+
+![](img/screenshot13.png)
+
+Teleroboxer
+
+![](img/screenshot9.png)
+
+Mario's Tennis
+
+![](img/screenshot10.png)
+
+##### Some older screenshots (interpreter):
 
 [Flappy Cheep Cheep](http://www.planetvb.com/modules/newbb/viewtopic.php?post_id=27419)
 
